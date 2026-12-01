@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#7E1C45" />
+
+  <!-- ===== FAVICON ===== -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta name="msapplication-TileColor" content="#7E1C45" />
+
+  <!-- ===== SCHEMA.ORG: страница романа ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://nataly-madam.ru/#website",
+        "url": "https://nataly-madam.ru/",
+        "name": "Натали Мадам",
+        "description": "Персональный сайт писательницы Натали Мадам: романы, рассказы, эссе о любви, психологии и самореализации.",
+        "inLanguage": "ru-RU",
+        "publisher": { "@id": "https://nataly-madam.ru/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://nataly-madam.ru/#person",
+        "name": "Натали Мадам",
+        "alternateName": ["Nataly Madam", "Натали Мадам"],
+        "url": "https://nataly-madam.ru/",
+        "image": "https://nataly-madam.ru/author.jpg",
+        "description": "Писательница, публицист, преподаватель. Пишу с 1997 года. 8 романов, 50+ рассказов.",
+        "jobTitle": ["Писательница", "Публицист", "Преподаватель"],
+        "knowsAbout": ["Литература", "Психология", "Самореализация", "Любовь", "Мистика", "Приключения"],
+        "sameAs": [
+          "https://vk.com/nataly_madam",
+          "https://www.youtube.com/@nataly_madam"
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://nataly-madam.ru/novels/podarok.html#webpage",
+        "url": "https://nataly-madam.ru/novels/podarok.html",
+        "name": "Подарок Тартини — роман Натали Мадам",
+        "description": "Мистический роман о сновидениях, любви и выборе. Границы между явью и сном тоньше струны скрипки.",
+        "inLanguage": "ru-RU",
+        "isPartOf": { "@id": "https://nataly-madam.ru/#website" },
+        "about": { "@id": "https://nataly-madam.ru/novels/podarok.html#book" },
+        "author": { "@id": "https://nataly-madam.ru/#person" }
+      },
+      {
+        "@type": "Book",
+        "@id": "https://nataly-madam.ru/novels/podarok.html#book",
+        "name": "Подарок Тартини",
+        "author": { "@type": "Person", "name": "Натали Мадам" },
+        "bookFormat": "https://schema.org/EBook",
+        "inLanguage": "ru-RU",
+        "genre": ["Мистика", "Романтическая проза", "Современная проза"],
+        "description": "Роман о том, как сны становятся явью, а явь — лишь отражением великого Царства Сновидений. Мистический триллер, где границы между мирами тоньше струны скрипки.",
+        "image": "https://nataly-madam.ru/novels/podarok.jpg",
+        "url": "https://nataly-madam.ru/novels/podarok.html",
+        "offers": {
+          "@type": "Offer",
+          "price": "150",
+          "priceCurrency": "RUB",
+          "availability": "https://schema.org/InStock",
+          "url": "https://nataly-madam.ru/novels/podarok.html#order",
+          "seller": { "@id": "https://nataly-madam.ru/#person" }
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://nataly-madam.ru/novels/podarok.html#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://nataly-madam.ru/" },
+          { "@type": "ListItem", "position": 2, "name": "Романы", "item": "https://nataly-madam.ru/novels.html" },
+          { "@type": "ListItem", "position": 3, "name": "Подарок Тартини" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <title>Подарок Тартини — роман Натали Мадам </title>
+  <meta name="description" content="Мистический роман «Подарок Тартини»: сны становятся явью, а явь — отражением Царства Сновидений. Заказать PDF — 150 ₽." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://nataly-madam.ru/novels/podarok.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="book" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:site_name" content="Натали Мадам" />
+  <meta property="og:title" content="Подарок Тартини — роман Натали Мадам" />
+  <meta property="og:description" content="Мистический роман о сновидениях, любви и выборе. PDF — 150 ₽." />
+  <meta property="og:url" content="https://nataly-madam.ru/novels/podarok.html" />
+  <meta property="og:image" content="https://nataly-madam.ru/novels/podarok.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Caveat:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,400&family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* ============================================================
+       ОБЩИЕ СТИЛИ САЙТА (шапка, подвал, кнопка «наверх», форма)
+       ============================================================ */
+    :root{
+      --rose:#A6295B;
+      --rose-deep:#7E1C45;
+      --rose-soft:#F3DCE6;
+      --cherry:#5C0A1E;
+      --cherry-deep:#3A0512;
+      --gold:#C9A227;
+      --gold-light:#E8C766;
+      --cream:#FBF7F2;
+      --ink:#2B2230;
+      --serif:'Playfair Display','Didot','Bodoni MT',Georgia,'Times New Roman',serif;
+      --serif-text:'Lora','Georgia','Times New Roman',serif;
+      --script:'Marck Script','Caveat','Georgia',cursive;
+      --sans:'Avenir Next','Segoe UI',system-ui,-apple-system,sans-serif;
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.6;overflow-x:hidden}
+
+    /* ── ШАПКА ── */
+    .site-header{
+      position:sticky;top:0;z-index:50;
+      background:rgba(251,247,242,.92);
+      backdrop-filter:blur(10px);
+      border-bottom:1px solid rgba(166,41,91,.15);
+    }
+    .header-inner{max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:18px 28px}
+    .logo{text-decoration:none;display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+    .logo-script{font-family:var(--script);font-size:1.9rem;line-height:1;color:var(--rose-deep);letter-spacing:.02em}
+    .logo-sub{font-size:.6rem;letter-spacing:.4em;text-transform:uppercase;color:rgba(126,28,69,.6);padding-left:.15em}
+    .site-header nav ul{display:flex;gap:24px;list-style:none}
+    .site-header nav a{
+      text-decoration:none;color:var(--ink);font-size:.76rem;letter-spacing:.18em;
+      text-transform:uppercase;font-weight:600;position:relative;padding:6px 0;
+      transition:color .25s;white-space:nowrap;
+    }
+    .site-header nav a::after{
+      content:'';position:absolute;left:50%;bottom:0;width:0;height:2px;
+      background:linear-gradient(90deg,var(--gold),var(--rose));
+      transition:all .3s;transform:translateX(-50%);
+    }
+    .site-header nav a:hover,
+    .site-header nav a[aria-current="page"]{color:var(--rose)}
+    .site-header nav a:hover::after,
+    .site-header nav a[aria-current="page"]::after{width:100%}
+    .burger{display:none;background:none;border:none;cursor:pointer;padding:6px}
+    .burger span{display:block;width:26px;height:2px;background:var(--rose-deep);margin:6px 0;border-radius:2px;transition:.3s}
+
+    /* ── ПОДВАЛ ── */
+    .site-footer{background:var(--rose-deep);color:#F3DCE6;padding:48px 28px 32px;text-align:center}
+    .footer-inner{max-width:1180px;margin:0 auto}
+    .footer-logo{font-family:var(--script);font-size:1.8rem;color:#F3DCE6;text-decoration:none;display:block;margin-bottom:12px}
+    .footer-copy{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;opacity:.75;line-height:1.8}
+    .footer-legal{
+      display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;
+      margin-top:20px;padding-top:20px;border-top:1px solid rgba(243,220,230,.15);
+    }
+    .footer-legal a{
+      font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;
+      color:rgba(243,220,230,.6);text-decoration:none;transition:color .25s;
+    }
+    .footer-legal a:hover{color:#F3DCE6}
+
+    /* ── КНОПКА «НАВЕРХ» ── */
+    .to-top{
+      position:fixed;left:24px;bottom:24px;width:56px;height:56px;border-radius:50%;
+      background:linear-gradient(135deg,var(--cherry) 0%,var(--cherry-deep) 100%);
+      color:var(--gold-light);border:none;cursor:pointer;
+      display:flex;align-items:center;justify-content:center;z-index:900;
+      opacity:0;pointer-events:none;transform:translateY(12px);
+      transition:opacity .35s ease, transform .35s ease, box-shadow .3s ease, background .3s ease;
+      box-shadow:0 8px 24px -10px rgba(58,5,18,.6), inset 0 1px 0 rgba(255,255,255,.15);
+    }
+    .to-top.is-visible{opacity:1;pointer-events:auto;transform:translateY(0)}
+    .to-top:hover{transform:translateY(-3px)}
+    .to-top svg{width:26px;height:26px;stroke:var(--gold-light);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;fill:none}
+
+    /* ── БЛОК ЗАКАЗА ── */
+    .order-section{
+      position:relative;padding:90px 28px 100px;
+      background: linear-gradient(180deg, #0f0815 0%, #0a0a1a 100%);
+      overflow:hidden;
+      scroll-margin-top:84px;
+    }
+    .order-inner{max-width:720px;margin:0 auto;position:relative;z-index:2;text-align:center}
+    .order-label{
+      display:inline-flex;align-items:center;gap:12px;
+      font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;
+      color:#e8a0bf;font-weight:700;margin-bottom:20px;
+    }
+    .order-label::before,
+    .order-label::after{content:'';width:36px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+    .order-label::after{background:linear-gradient(90deg,var(--gold),transparent)}
+    .order-title{
+      font-family:var(--serif);
+      font-size:clamp(1.7rem,3.6vw,2.7rem);
+      font-weight:800;color:#f8f1e0;line-height:1.15;margin-bottom:18px;
+    }
+    .order-title em{font-style:italic;font-weight:500;color:#e8a0bf}
+    .order-desc{
+      font-family:var(--serif-text);font-size:1.05rem;line-height:1.85;
+      color:#c8bfb0;max-width:56ch;margin:0 auto 32px;
+    }
+    .order-desc b{color:#f8f1e0}
+    .order-mail-btn{
+      display:inline-flex;align-items:center;gap:10px;
+      padding:16px 34px;border-radius:999px;
+      background:linear-gradient(135deg,var(--rose) 0%,var(--rose-deep) 100%);
+      color:#fff;text-decoration:none;font-weight:700;font-size:.85rem;
+      letter-spacing:.14em;text-transform:uppercase;
+      box-shadow:0 16px 32px -12px rgba(126,28,69,.5);
+      transition:transform .3s ease, box-shadow .3s ease;
+    }
+    .order-mail-btn:hover{transform:translateY(-3px);box-shadow:0 22px 40px -12px rgba(126,28,69,.55)}
+    .order-divider{
+      display:flex;align-items:center;gap:14px;margin:36px 0 26px;
+      font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;
+      color:#a89f91;font-weight:600;
+    }
+    .order-divider::before,
+    .order-divider::after{content:'';flex:1;height:1px;background:rgba(232,160,191,.25)}
+    .order-form{display:grid;gap:16px;text-align:left}
+    .order-form label{
+      display:flex;flex-direction:column;gap:6px;
+      font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+      color:#e8a0bf;font-weight:700;
+    }
+    .order-form input,
+    .order-form textarea{
+      font-family:var(--serif-text);font-size:1rem;color:#f0e6d2;
+      background:rgba(255,255,255,.04);border:1px solid rgba(232,160,191,.25);border-radius:14px;
+      padding:14px 16px;outline:none;transition:border-color .25s, box-shadow .25s;
+      resize:vertical;
+    }
+    .order-form input::placeholder,
+    .order-form textarea::placeholder{color:rgba(200,191,176,.5)}
+    .order-form input:focus,
+    .order-form textarea:focus{border-color:#e8a0bf;box-shadow:0 0 0 3px rgba(232,160,191,.15)}
+    .order-form button{
+      justify-self:start;padding:15px 36px;border:none;border-radius:999px;cursor:pointer;
+      background:linear-gradient(135deg,var(--rose-deep) 0%,var(--cherry) 100%);
+      color:#fff;font-weight:800;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+      box-shadow:0 14px 30px -12px rgba(126,28,69,.5);
+      transition:transform .3s ease, box-shadow .3s ease;
+    }
+    .order-form button:hover{transform:translateY(-2px);box-shadow:0 20px 38px -12px rgba(126,28,69,.6)}
+    .order-note{font-size:.82rem;color:#a89f91;line-height:1.6;margin-top:4px}
+    .order-note a{color:#e8a0bf}
+
+    /* ── ЧЕКБОКС СОГЛАСИЯ ── */
+    .order-consent{
+      display:flex;align-items:flex-start;gap:10px;
+      font-size:.82rem;line-height:1.5;color:#c8bfb0;
+      font-weight:400;letter-spacing:0;text-transform:none;cursor:pointer;
+    }
+    .order-consent input[type="checkbox"]{
+      flex:0 0 auto;width:18px;height:18px;margin-top:2px;
+      accent-color:#e8a0bf;cursor:pointer;
+    }
+    .order-consent a{color:#e8a0bf;text-decoration:underline;text-underline-offset:2px}
+
+    /* ── АДАПТИВ ШАПКИ/ПОДВАЛА/ЗАКАЗА ── */
+    @media (max-width:920px){
+      .site-header nav ul{
+        position:fixed;top:66px;right:0;flex-direction:column;
+        background:#fff;width:min(300px,80vw);height:calc(100vh - 66px);
+        padding:36px;gap:26px;transform:translateX(100%);
+        transition:transform .35s;box-shadow:-20px 0 40px rgba(126,28,69,.15);
+      }
+      .site-header nav ul.open{transform:translateX(0)}
+      .burger{display:block}
+    }
+    @media (max-width:640px){
+      .header-inner{padding:14px 18px}
+      .logo-script{font-size:1.5rem}
+      .logo-sub{font-size:.52rem;letter-spacing:.3em}
+      .order-section{padding:70px 20px 80px}
+      .order-form button{justify-self:stretch;width:100%}
+      .to-top{width:48px;height:48px;left:16px;bottom:16px}
+      .to-top svg{width:22px;height:22px}
+      .footer-legal{gap:6px 14px}
+    }
+
+    /* ============================================================
+       ПРОМО: «ПОДАРОК ТАРТИНИ»
+       ============================================================ */
+    .vb-ptb-hero, .vb-ptb-hero * { box-sizing: border-box; }
+    .vb-ptb-hero input, .vb-ptb-hero textarea, .vb-ptb-hero select { font: inherit; }
+    .vb-ptb-hero {
+      position: relative; width: 100%; min-height: 100vh;
+      background: linear-gradient(160deg, #0a0a1a 0%, #1a1025 40%, #0d0d1f 100%);
+      color: #f0e6d2; font-family: Georgia, 'Times New Roman', serif;
+      overflow: hidden; padding: 0; margin: 0;
+    }
+    .vb-ptb-hero__bg-decor { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
+    .vb-ptb-hero__bg-decor svg { position: absolute; }
+    .vb-ptb-moon { top: 8%; right: 10%; width: clamp(80px, 12vw, 160px); height: auto; opacity: 0.25; }
+    .vb-ptb-stars { top: 18%; left: 17%; width: clamp(280px, 42vw, 520px); height: auto; }
+    .vb-ptb-hero__content {
+      position: relative; z-index: 2; max-width: 1280px; margin: 0 auto;
+      padding: clamp(20px, 4vw, 60px) clamp(16px, 3vw, 40px);
+      display: grid; grid-template-columns: 1fr; gap: clamp(32px, 5vw, 64px);
+      align-items: center; min-height: 100vh;
+    }
+    @media (min-width: 960px) {
+      .vb-ptb-hero__content { grid-template-columns: 1.1fr 0.9fr; }
+    }
+    .vb-ptb-hero__text { display: flex; flex-direction: column; gap: clamp(20px, 3vw, 32px); }
+    .vb-ptb-breadcrumb {
+      display: flex; align-items: center; gap: 10px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: clamp(11px, 1.2vw, 13px); color: #a89f91;
+      text-transform: uppercase; letter-spacing: 0.12em;
+    }
+    .vb-ptb-breadcrumb a { color: #a89f91; text-decoration: none; transition: color 0.3s ease; }
+    .vb-ptb-breadcrumb a:hover { color: #e8a0bf; }
+    .vb-ptb-breadcrumb__sep { color: #6b6055; }
+    .vb-ptb-breadcrumb__current { color: #e8a0bf; }
+    .vb-ptb-hero__title {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: clamp(36px, 6vw, 72px); line-height: 1.05; font-weight: 400;
+      color: #f8f1e0; margin: 0; text-wrap: balance; letter-spacing: -0.02em;
+    }
+    .vb-ptb-hero__title em { font-style: italic; color: #e8a0bf; }
+    .vb-ptb-hero__subtitle {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: clamp(15px, 1.6vw, 18px); line-height: 1.7;
+      color: #c8bfb0; max-width: 520px; margin: 0;
+    }
+    .vb-ptb-hero__author {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: clamp(13px, 1.4vw, 16px); color: #a89f91;
+      letter-spacing: 0.15em; text-transform: uppercase;
+    }
+    .vb-ptb-hero__badge {
+      display: inline-block; align-self: flex-start;
+      background: linear-gradient(135deg, #e8a0bf 0%, #c47a9a 100%);
+      color: #0a0a1a; padding: 14px 28px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: clamp(12px, 1.3vw, 15px); font-weight: 600;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      border-radius: 2px; box-shadow: 0 4px 24px rgba(232, 160, 191, 0.25);
+    }
+
+        /* ── КАСКАД: два фото ── */
+    .vb-ptb-cascade {
+      position: relative; width: 100%;
+      height: clamp(420px, 55vh, 640px);
+    }
+    .vb-ptb-cascade__img {
+      position: absolute; border-radius: 2px; overflow: hidden;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .vb-ptb-cascade__img img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+      filter: saturate(0.85) contrast(1.1);
+    }
+
+    /* Большое квадратное фото */
+    .vb-ptb-cascade__img--main {
+      width: clamp(220px, 32vw, 400px);
+      height: clamp(220px, 32vw, 400px);
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%) rotate(-2deg);
+      z-index: 3;
+    }
+
+    /* Маленькое фото — поверх большого, исходная позиция */
+    .vb-ptb-cascade__img--small {
+      width: clamp(100px, 16vw, 180px);
+      height: clamp(120px, 20vw, 220px);
+      top: 55%; right: 15%;
+      transform: rotate(7deg);
+      opacity: 0.85;
+      z-index: 5;
+    }
+
+    /* Декоративная рамка вокруг большого фото */
+    .vb-ptb-cascade__frame {
+      position: absolute; border: 1px solid rgba(232, 160, 191, 0.25);
+      border-radius: 2px; pointer-events: none; z-index: 1;
+    }
+    .vb-ptb-cascade__frame--1 {
+      width: clamp(220px, 32vw, 400px);
+      height: clamp(220px, 32vw, 400px);
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%) rotate(2deg);
+    }
+
+    @keyframes vb-ptb-twinkle {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 1; }
+    }
+    .vb-ptb-star { fill: #f8f1e0; animation: vb-ptb-twinkle 2.5s ease-in-out infinite; }
+
+    @media (max-width: 640px) {
+      .vb-ptb-cascade { height: clamp(360px, 70vw, 480px); }
+      .vb-ptb-cascade__img--main { width: clamp(190px, 55vw, 280px); height: clamp(190px, 55vw, 280px); }
+      .vb-ptb-cascade__img--small { right: 8%; top: 50%; }
+      .vb-ptb-cascade__frame--1 { width: clamp(190px, 55vw, 280px); height: clamp(190px, 55vw, 280px); }
+    }
+
+    /* Декоративная рамка вокруг большого фото */
+    .vb-ptb-cascade__frame {
+      position: absolute; border: 1px solid rgba(232, 160, 191, 0.25);
+      border-radius: 2px; pointer-events: none; z-index: 1;
+    }
+    .vb-ptb-cascade__frame--1 {
+      width: clamp(220px, 32vw, 400px);
+      height: clamp(220px, 32vw, 400px);
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%) rotate(2deg);
+    }
+
+    @keyframes vb-ptb-twinkle {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 1; }
+    }
+    .vb-ptb-star { fill: #f8f1e0; animation: vb-ptb-twinkle 2.5s ease-in-out infinite; }
+
+    @media (max-width: 640px) {
+      .vb-ptb-cascade { height: clamp(340px, 75vw, 440px); }
+      .vb-ptb-cascade__img--main { width: clamp(190px, 55vw, 280px); height: clamp(190px, 55vw, 280px); }
+      .vb-ptb-cascade__img--small { top: 6%; right: 2%; }
+      .vb-ptb-cascade__frame--1 { width: clamp(190px, 55vw, 280px); height: clamp(190px, 55vw, 280px); }
+    }
+
+    .vb-s01-story, .vb-s01-story * { box-sizing: border-box; }
+    .vb-s01-story input, .vb-s01-story textarea, .vb-s01-story select { font: inherit; }
+    .vb-s01-story {
+      position: relative; width: 100%;
+      background: linear-gradient(180deg, #0d0d1f 0%, #120a18 50%, #0d0d1f 100%);
+      color: #f0e6d2; font-family: Georgia, 'Times New Roman', serif;
+      overflow: hidden; padding: clamp(60px, 8vw, 120px) 0; margin: 0;
+    }
+    .vb-s01-story__wrap { max-width: 1100px; margin: 0 auto; padding: 0 clamp(16px, 3vw, 40px); }
+    .vb-s01-story__heading {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: clamp(28px, 4vw, 48px); font-weight: 400;
+      color: #f8f1e0; margin: 0 0 clamp(40px, 5vw, 72px) 0;
+      text-align: center; text-wrap: balance; letter-spacing: -0.02em;
+    }
+    .vb-s01-story__heading em { font-style: italic; color: #e8a0bf; }
+    .vb-s01-chapter {
+      display: grid; grid-template-columns: 1fr; gap: clamp(24px, 4vw, 48px);
+      align-items: center; margin-bottom: clamp(48px, 6vw, 80px);
+    }
+    @media (min-width: 768px) {
+      .vb-s01-chapter { grid-template-columns: 1fr 1fr; }
+      .vb-s01-chapter--reverse .vb-s01-chapter__text { order: 2; }
+      .vb-s01-chapter--reverse .vb-s01-chapter__media { order: 1; }
+    }
+    .vb-s01-chapter__text {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: clamp(15px, 1.5vw, 17px); line-height: 1.8;
+      color: #c8bfb0;
+    }
+    .vb-s01-chapter__text p { margin: 0 0 1em 0; }
+    .vb-s01-chapter__media {
+      position: relative; border-radius: 2px; overflow: hidden;
+      box-shadow: 0 16px 48px rgba(0,0,0,0.45);
+    }
+    .vb-s01-chapter__media img { width: 100%; height: auto; display: block; filter: saturate(0.85) contrast(1.08); }
+    .vb-s01-chapter__media::after {
+      content: ''; position: absolute; inset: 0;
+      border: 1px solid rgba(232, 160, 191, 0.18); border-radius: 2px; pointer-events: none;
+    }
+
+    .vb-s02-quotes, .vb-s02-quotes * { box-sizing: border-box; }
+    .vb-s02-quotes input, .vb-s02-quotes textarea, .vb-s02-quotes select { font: inherit; }
+    .vb-s02-quotes {
+      position: relative; width: 100%;
+      background: linear-gradient(180deg, #0d0d1f 0%, #0f0815 100%);
+      color: #f0e6d2; font-family: Georgia, 'Times New Roman', serif;
+      overflow: hidden; padding: clamp(60px, 8vw, 120px) 0; margin: 0;
+    }
+    .vb-s02-quotes__wrap { max-width: 1100px; margin: 0 auto; padding: 0 clamp(16px, 3vw, 40px); }
+    .vb-s02-quotes__heading {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: clamp(28px, 4vw, 48px); font-weight: 400;
+      color: #f8f1e0; margin: 0 0 clamp(40px, 5vw, 72px) 0;
+      text-align: center; text-wrap: balance; letter-spacing: -0.02em;
+    }
+    .vb-s02-quotes__heading em { font-style: italic; color: #e8a0bf; }
+    .vb-s02-grid {
+      display: grid; grid-template-columns: 1fr; gap: clamp(24px, 3vw, 36px);
+    }
+    @media (min-width: 768px) {
+      .vb-s02-grid { grid-template-columns: 1fr 1fr; }
+    }
+    .vb-s02-card {
+      position: relative; padding: clamp(28px, 3vw, 40px);
+      background: rgba(255,255,255,0.02);
+      border: 1px solid rgba(232, 160, 191, 0.12); border-radius: 2px;
+    }
+    .vb-s02-card__corner {
+      position: absolute; width: 24px; height: 24px;
+      border-color: #e8a0bf; border-style: solid; opacity: 0.5;
+    }
+    .vb-s02-card__corner--tl { top: -1px; left: -1px; border-width: 1px 0 0 1px; }
+    .vb-s02-card__corner--tr { top: -1px; right: -1px; border-width: 1px 1px 0 0; }
+    .vb-s02-card__corner--bl { bottom: -1px; left: -1px; border-width: 0 0 1px 1px; }
+    .vb-s02-card__corner--br { bottom: -1px; right: -1px; border-width: 0 1px 1px 0; }
+    .vb-s02-card__icon {
+      width: 28px; height: 28px; margin-bottom: 16px; opacity: 0.7;
+    }
+    .vb-s02-card__text {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: clamp(16px, 1.6vw, 20px); line-height: 1.65;
+      color: #f0e6d2; margin: 0 0 18px 0; font-style: italic;
+    }
+    .vb-s02-card__source {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 13px; color: #a89f91; letter-spacing: 0.08em; text-transform: uppercase;
+    }
+
+    .vb-s03-reviews, .vb-s03-reviews * { box-sizing: border-box; }
+    .vb-s03-reviews input, .vb-s03-reviews textarea, .vb-s03-reviews select { font: inherit; }
+    .vb-s03-reviews {
+      position: relative; width: 100%;
+      background: linear-gradient(180deg, #0f0815 0%, #0a0a1a 100%);
+      color: #f0e6d2; font-family: Georgia, 'Times New Roman', serif;
+      overflow: hidden; padding: clamp(60px, 8vw, 120px) 0 clamp(80px, 10vw, 140px) 0; margin: 0;
+    }
+    .vb-s03-reviews__wrap { max-width: 1100px; margin: 0 auto; padding: 0 clamp(16px, 3vw, 40px); }
+    .vb-s03-reviews__heading {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: clamp(28px, 4vw, 48px); font-weight: 400;
+      color: #f8f1e0; margin: 0 0 clamp(40px, 5vw, 72px) 0;
+      text-align: center; text-wrap: balance; letter-spacing: -0.02em;
+    }
+    .vb-s03-reviews__heading em { font-style: italic; color: #e8a0bf; }
+    .vb-s03-grid {
+      display: grid; grid-template-columns: 1fr; gap: clamp(24px, 3vw, 32px);
+    }
+    @media (min-width: 768px) {
+      .vb-s03-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    .vb-s03-card {
+      position: relative; padding: clamp(24px, 2.5vw, 32px);
+      background: rgba(255,255,255,0.025);
+      border: 1px solid rgba(232, 160, 191, 0.1); border-radius: 2px;
+      display: flex; flex-direction: column; gap: 18px;
+    }
+    .vb-s03-card__header { display: flex; align-items: center; gap: 14px; }
+    .vb-s03-card__avatar {
+      width: 48px; height: 48px; border-radius: 50%; overflow: hidden;
+      flex-shrink: 0; border: 1px solid rgba(232, 160, 191, 0.25);
+    }
+    .vb-s03-card__avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .vb-s03-card__meta { display: flex; flex-direction: column; gap: 4px; }
+    .vb-s03-card__name {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 15px; font-weight: 600; color: #f8f1e0; margin: 0;
+    }
+    .vb-s03-card__role {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 12px; color: #a89f91; letter-spacing: 0.06em;
+    }
+    .vb-s03-card__stars { display: flex; gap: 4px; }
+    .vb-s03-card__stars img { width: 16px; height: 16px; }
+    .vb-s03-card__text {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: clamp(14px, 1.3vw, 15px); line-height: 1.7;
+      color: #c8bfb0; margin: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= ШАПКА САЙТА ================= -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="../index.html" aria-label="Натали Мадам — на главную">
+        <span class="logo-script">nataly-madam.ru</span>
+        <span class="logo-sub">Последний романтик</span>
+      </a>
+      <button class="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav aria-label="Основная навигация">
+        <ul id="menu">
+          <li><a href="../index.html">Об авторе</a></li>
+          <li><a href="../novels.html">Романы</a></li>
+          <li><a href="../stories.html">Рассказы</a></li>
+          <li><a href="../dali/dali.html">Притчи Дали</a></li>
+          <li><a href="../reticule/reticule.html">Ридикюль</a></li>
+          <li><a href="../tais/tais.html">Женский тренинг</a></li>
+          <li><a href="../contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         ПРОМО: «ПОДАРОК ТАРТИНИ»
+         ============================================================ -->
+
+    <!-- 1. HERO -->
+    <section class="vb-ptb-hero" id="vb-ptb-hero" data-section-name="Промо книги" aria-label="Промо-страница книги Подарок Тартини">
+      <div class="vb-ptb-hero__bg-decor" aria-hidden="true">
+        <svg class="vb-ptb-moon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="45" stroke="#e8a0bf" stroke-width="0.5" fill="none"/>
+          <circle cx="50" cy="50" r="38" stroke="#e8a0bf" stroke-width="0.3" fill="none" opacity="0.5"/>
+          <path d="M50 5 A45 45 0 1 0 50 95 A35 35 0 1 1 50 5Z" fill="#e8a0bf" opacity="0.12"/>
+        </svg>
+        <svg class="vb-ptb-stars" viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g opacity="0.9">
+            <circle cx="30" cy="40" r="1.5" class="vb-ptb-star" style="animation-delay:0s"/>
+            <circle cx="55" cy="25" r="1" class="vb-ptb-star" style="animation-delay:0.4s"/>
+            <circle cx="80" cy="50" r="1.2" class="vb-ptb-star" style="animation-delay:0.8s"/>
+            <circle cx="110" cy="30" r="1.8" class="vb-ptb-star" style="animation-delay:1.2s"/>
+            <circle cx="140" cy="55" r="1" class="vb-ptb-star" style="animation-delay:0.2s"/>
+            <circle cx="170" cy="20" r="1.4" class="vb-ptb-star" style="animation-delay:0.6s"/>
+            <circle cx="200" cy="45" r="1" class="vb-ptb-star" style="animation-delay:1.0s"/>
+            <circle cx="230" cy="25" r="1.6" class="vb-ptb-star" style="animation-delay:1.4s"/>
+            <circle cx="260" cy="60" r="1.1" class="vb-ptb-star" style="animation-delay:0.3s"/>
+            <circle cx="290" cy="35" r="1.3" class="vb-ptb-star" style="animation-delay:0.7s"/>
+            <circle cx="320" cy="50" r="1" class="vb-ptb-star" style="animation-delay:1.1s"/>
+            <circle cx="350" cy="28" r="1.5" class="vb-ptb-star" style="animation-delay:0.5s"/>
+            <circle cx="380" cy="48" r="1.2" class="vb-ptb-star" style="animation-delay:0.9s"/>
+            <circle cx="45" cy="80" r="1" class="vb-ptb-star" style="animation-delay:1.3s"/>
+            <circle cx="90" cy="95" r="1.4" class="vb-ptb-star" style="animation-delay:0.1s"/>
+            <circle cx="130" cy="85" r="1" class="vb-ptb-star" style="animation-delay:0.5s"/>
+            <circle cx="180" cy="100" r="1.2" class="vb-ptb-star" style="animation-delay:0.9s"/>
+            <circle cx="220" cy="80" r="1.5" class="vb-ptb-star" style="animation-delay:1.3s"/>
+            <circle cx="270" cy="95" r="1" class="vb-ptb-star" style="animation-delay:0.3s"/>
+            <circle cx="310" cy="75" r="1.3" class="vb-ptb-star" style="animation-delay:0.7s"/>
+            <circle cx="360" cy="90" r="1.1" class="vb-ptb-star" style="animation-delay:1.1s"/>
+
+          </g>
+        </svg>
+      </div>
+      <div class="vb-ptb-hero__content">
+        <div class="vb-ptb-hero__text">
+          <nav class="vb-ptb-breadcrumb" aria-label="Хлебные крошки">
+            <a href="../index.html">Главная</a>
+            <span class="vb-ptb-breadcrumb__sep">/</span>
+            <a href="../novels.html">Романы</a>
+            <span class="vb-ptb-breadcrumb__sep">/</span>
+            <span class="vb-ptb-breadcrumb__current">Подарок Тартини</span>
+          </nav>
+          <p class="vb-ptb-hero__author">Натали Мадам</p>
+          <h1 class="vb-ptb-hero__title"><em>Подарок</em><br>Тартини</h1>
+          <p class="vb-ptb-hero__subtitle">Роман о том, как сны становятся явью, а явь — лишь отражением загадочного Царства Сновидений. Две истории любви на границе между Реальностью и Потусторонним.</p>
+          <div class="vb-ptb-hero__badge">мистический роман о сновидениях, любви и выборе</div>
+        </div>
+        <div class="vb-ptb-cascade">
+          <div class="vb-ptb-cascade__frame vb-ptb-cascade__frame--1"></div>
+          <div class="vb-ptb-cascade__img vb-ptb-cascade__img--main"><img src="skripka.jpg" alt="Бог сна играет на скрипке Дьявольскую сонату" loading="eager"></div>
+          <div class="vb-ptb-cascade__img vb-ptb-cascade__img--small"><img src="dance.jpg" alt="Мужчина и женщина танцуют вальс в сновидении" loading="eager"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. СЮЖЕТ -->
+    <section class="vb-s01-story" id="vb-s01-story" data-section-name="Сюжет романа" aria-label="Описание сюжета книги">
+      <div class="vb-s01-story__wrap">
+        <h2 class="vb-s01-story__heading"><em>О</em> романе</h2>
+        <div class="vb-s01-chapter">
+          <div class="vb-s01-chapter__text">
+            <p>Дарья — учительница литературы из обычной московской школы, чья жизнь круто меняется после дерзкой речи на педсовете. Преданность девушки подлинному смыслу образования и отказ играть по правилам бюрократической системы делают её изгоем среди коллег и приближают увольнение. Но именно в этот момент отчаяния в её мир вторгается Гипнос — бог Царства Сновидений, который избирает её своей спутницей и будущей правительницей загадочного мира снов.</p>
+            <p>Границы между явью и сном начинают стираться, когда Дарья обретает волшебную ручку с сонными чернилами и способность путешествовать по снам других людей. Она проникает в сон главы государства, пытается спасти своего ученика Стаса, мечтающего стать президентом, и постигает законы параллельной реальности, где время течёт иначе, а желания обретают плоть.</p>
+          </div>
+          <div class="vb-s01-chapter__media">
+            <img src="horse.jpg" alt="Девушка на коне в ночном небе среди сюрреалистичного пейзажа" loading="lazy">
+          </div>
+        </div>
+        <div class="vb-s01-chapter vb-s01-chapter--reverse">
+          <div class="vb-s01-chapter__text">
+            <p>Каждое вторжение Дарьи в чужие сновидения открывает новые тайны и опасности. Она видит, как люди используют сны для развлечения и разрушения, и понимает, что Царство Сна — не просто театр фантазий, а живое государство со своими законами, чувствами и судьбами. Профессор Гюнтер Румпф, исследователь сновидений, становится её неожиданным союзником, а президент страны — тем, ради кого она готова поколебать выбор самого Гипноса.</p>
+            <p> Но чем глубже Дарья погружается в мир сновидений, тем очевиднее становится: любой выбор имеет цену, а любовь между человеком и богом — хрупкая нить, способная либо спасти оба мира, либо разрушить их.</p>
+          </div>
+          <div class="vb-s01-chapter__media">
+            <img src="gipnos.jpg" alt="Гипнос играет на флейте на ступенях своего дворца" loading="lazy">
+          </div>
+        </div>
+        <div class="vb-s01-chapter">
+          <div class="vb-s01-chapter__text">
+            <p>Перед героиней встаёт невозможный выбор: остаться в мире людей ради запретной любви к президенту или принять бессмертие в Царстве Сна, став равной богу. В её душе бушует битва между человеческим и сверхъестественным, между долгом и страстью, между верностью себе и жертвой ради других.</p>
+            <p>«Подарок Тартини» — это роман о том, что такое истинная любовь, может ли сон изменить реальность и какую цену приходится платить за волшебство. Книга приглашает читателя взглянуть в зеркало сновидений и найти там отражение собственной души.</p>
+          </div>
+          <div class="vb-s01-chapter__media">
+            <img src="metro.jpg" alt="Сказочная пара на коне в московском метро среди уставших людей" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ЦИТАТЫ -->
+    <section class="vb-s02-quotes" id="vb-s02-quotes" data-section-name="Цитаты из книги" aria-label="Ключевые цитаты">
+      <div class="vb-s02-quotes__wrap">
+        <h2 class="vb-s02-quotes__heading"><em>Ключевые</em> цитаты</h2>
+        <div class="vb-s02-grid">
+          <div class="vb-s02-card">
+            <div class="vb-s02-card__corner vb-s02-card__corner--tl"></div>
+            <div class="vb-s02-card__corner vb-s02-card__corner--tr"></div>
+            <div class="vb-s02-card__corner vb-s02-card__corner--bl"></div>
+            <div class="vb-s02-card__corner vb-s02-card__corner--br"></div>
+           
+            <p class="vb-s02-card__text">«Когда я впервые столкнулся с вопросами природы сна, я был ещё студентом, и сон мне тогда казался чаровником кружевного сказочного замысла.»</p>
+            <p class="vb-s02-card__source">Гюнтер Румпф</p>
+          </div>
+          <div class="vb-s02-card">
+            <div class="vb-s02-card__corner vb-s02-card__corner--tl"></div>
+            <div class="vb-s02-card__corner vb-s02-card__corner--tr"></div>
+            <div class="vb-s02-card__corner vb-s02-card__corner--bl"></div>
+            <div class="vb-s02-card__corner vb-s02-card__corner--br"></div>
+      
+            <p class="vb-s02-card__text">«Ты ещё юна, слишком юна, и многого не понимаешь. В тебе кипят чувства, и стал бы я президентом, если бы был столь же эмоционален?»</p>
+            <p class="vb-s02-card__source">Виталий Александрович</p>
+          </div>
+          <div class="vb-s02-card">
+            <div class="vb-s02-card__corner vb-s02-card__corner--tl"></div>
+            <div class="vb-s02-card__corner vb-s02-card__corner--tr"></div>
+            <div class="vb-s02-card__corner vb-s02-card__corner--bl"></div>
+            <div class="vb-s02-card__corner vb-s02-card__corner--br"></div>
+           
+            <p class="vb-s02-card__text">«Но если Явь сможет при этом выжить, то Сновидения погибнут, потому что перестанут быть отражением Яви. Есть ли смысл в существовании всех этих сонных чудес, если они никому не будут сниться?»</p>
+            <p class="vb-s02-card__source">Гипнос</p>
+          </div>
+          <div class="vb-s02-card">
+            <div class="vb-s02-card__corner vb-s02-card__corner--tl"></div>
+            <div class="vb-s02-card__corner vb-s02-card__corner--tr"></div>
+            <div class="vb-s02-card__corner vb-s02-card__corner--bl"></div>
+            <div class="vb-s02-card__corner vb-s02-card__corner--br"></div>
+    
+            <p class="vb-s02-card__text">«Взрослые пичкают нас сказками, поощряют веру в Деда Мороза и приветствуют волшебство в детских фантазиях. Но стоит детям чуть подрасти, как те же взрослые лишают  их веры в существование чудес.»</p>
+            <p class="vb-s02-card__source">Дарья</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ОТЗЫВЫ -->
+    <section class="vb-s03-reviews" id="vb-s03-reviews" data-section-name="Отзывы читателей" aria-label="Отзывы о книге">
+      <div class="vb-s03-reviews__wrap">
+        <h2 class="vb-s03-reviews__heading"><em>Отзывы</em> читателей</h2>
+        <div class="vb-s03-grid">
+          <div class="vb-s03-card">
+            <div class="vb-s03-card__header">
+              <div class="vb-s03-card__avatar"><img src="avatar1.jpg" alt="Елена К."></div>
+              <div class="vb-s03-card__meta">
+                <p class="vb-s03-card__name">Lady Night</p>
+                <p class="vb-s03-card__role">фантазерка</p>
+              </div>
+            </div>
+          
+            <p class="vb-s03-card__text">«Натали Мадам создаёт удивительный мир, где философия сновидений переплетается с психологией и политикой, балансируя между романтической драмой и 
+             мистическим триллером.Я очень люблю все, что связанно с мистикой, читаю запоем. Если вам нравится Мастер и Маргарита, то понравится и Подарок Тартини. Буду ли перечитывать? Однозначно! Мир сновидений у Таши получился настолько волшебным и увлекательным, 
+              что хочется еще раз побывать в нем. Ну и Гипнос, конечно, незабываем - мой идеал мужчины. Жаль только, что лишь боги могут быть такими... :)»</p>
+          </div>
+          <div class="vb-s03-card">
+            <div class="vb-s03-card__header">
+              <div class="vb-s03-card__avatar"><img src="avatar3.jpg" alt="Михаил Р."></div>
+              <div class="vb-s03-card__meta">
+                <p class="vb-s03-card__name">Царица Савская</p>
+                <p class="vb-s03-card__role">читательница</p>
+              </div>
+            </div>
+
+            <p class="vb-s03-card__text">«Хороший мистический роман с элементами детектива и романтичным флёром. Сны 
+               всегда интересовали меня, так как регулярно погружаюсь в них в фантастические миры, а просыпаюсь под впечатлением, которое долго не отпускает. 
+                Добротный сюжет, увлекательные диалоги, над которыми хочется размышлять, хорошо показаны грехи и добродетели "среднего человека", и превращение 
+                  из Золушки в Принцессу, только не такое, к какому мы привыкли - внешность, богатство. А превращение духовное, ведущее в Высшие слои бытия. 
+                     Необычный конец. С одной стороны - трагический. С другой - счастливый. Сложно было принять этот парадокс. Не поняла сначала, какие слезы полились 
+                       из моих глаз - то ли счастья, то ли печали. Но был мощный катарсис и пришло понимание, что то - слезы счастья.»</p>
+          </div>
+          <div class="vb-s03-card">
+            <div class="vb-s03-card__header">
+              <div class="vb-s03-card__avatar"><img src="avatar2.jpg" alt="Анна С."></div>
+              <div class="vb-s03-card__meta">
+                <p class="vb-s03-card__name">Анна С.</p>
+                <p class="vb-s03-card__role">читательница</p>
+              </div>
+            </div>
+
+            <p class="vb-s03-card__text">«Читала всю ночь. Мистика, любовь, мечты о лучшем мире — всё это подано с невероятной искренностью и красотой. Всегда читаю отзывы перед 
+тем как взяться за книгу. Правда, доверяю им все меньше, вдруг заказные? Но решила довериться. Понравился сайт:) Подумалось, вдруг и книги с такой же душой написаны? 
+Не пожалела. Пока прочитала два романа Натали Мадам, оба понравились. Подарок Тартини заворожил, с головой ушла в книгу, хотя поначалу показалась сложной для 
+романтической истории. Потом втянулась, поймала себя на мысли, что давно такой хорошей вещи не читала. Успехов Вам, Натали, радуйте нас своим талантом и своими добрыми, светлыми мирами!»</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ЗАКАЗ КНИГИ ================= -->
+    <section class="order-section" id="order" aria-labelledby="order-title">
+      <div class="order-inner">
+        <span class="order-label">Заказ книги</span>
+        <h2 class="order-title" id="order-title">Хотите прочитать <em>«Подарок Тартини»</em>?</h2>
+        <p class="order-desc">
+          Напишите мне — я пришлю PDF-версию романа. Стоимость — <b>150 ₽</b>.
+          Оплата после подтверждения заказа: я отвечу на ваше письмо и пришлю реквизиты.
+        </p>
+
+        <a class="order-mail-btn" id="mailBtn" href="mailto:natalymadam@yandex.ru">
+          ✉ Написать на почту
+        </a>
+
+        <div class="order-divider">или заполните форму</div>
+
+        <form class="order-form" id="orderForm">
+          <label>
+            Ваше имя
+            <input type="text" name="name" required placeholder="Как к вам обращаться?">
+          </label>
+          <label>
+            Email или телефон для ответа
+            <input type="text" name="contact" required placeholder="Куда прислать ответ?">
+          </label>
+          <label>
+            Сообщение
+            <textarea name="message" rows="4">Здравствуйте! Хочу приобрести роман «Подарок Тартини» в PDF.</textarea>
+          </label>
+          <label class="order-consent">
+            <input type="checkbox" name="consent" required>
+            <span>
+              Я согласен(на) на обработку моих персональных данных
+              (имя, контакт) для ответа на заявку о покупке книги.
+              <a href="../privacy.html" target="_blank" rel="noopener">Политика конфиденциальности</a>
+            </span>
+          </label>
+          <button type="submit">Отправить письмо</button>
+          <p class="order-note">
+            Форма откроет ваш почтовый клиент с готовым письмом на
+            <a href="mailto:natalymadam@yandex.ru">natalymadam@yandex.ru</a>.
+            Если он не открылся — просто напишите на этот адрес.
+          </p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= ПОДВАЛ САЙТА ================= -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="footer-logo" href="../index.html">nataly-madam.ru</a>
+      <div class="footer-copy">© 2026 Натали Мадам. Все права защищены.</div>
+      <div class="footer-legal">
+        <a href="../privacy.html">Политика конфиденциальности</a>
+        <a href="../soglasie.html">Согласие на обработку данных</a>
+        <a href="../terms.html">Пользовательское соглашение</a>
+        <a href="../offer.html">Публичная оферта</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Кнопка «наверх» -->
+  <button class="to-top" aria-label="Наверх">
+    <svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script>
+    /* ── Бургер-меню ── */
+    const burger = document.querySelector('.burger');
+    const menu = document.getElementById('menu');
+    if (burger && menu) {
+      burger.addEventListener('click', () => {
+        const open = menu.classList.toggle('open');
+        burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+        menu.classList.remove('open');
+        burger.setAttribute('aria-expanded', 'false');
+      }));
+    }
+
+    /* ── Кнопка «наверх» ── */
+    const toTop = document.querySelector('.to-top');
+    if (toTop) {
+      window.addEventListener('scroll', () => {
+        toTop.classList.toggle('is-visible', window.scrollY > 500);
+      }, { passive: true });
+      toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    }
+
+    /* ── Кнопка «Написать на почту» ── */
+    const mailBtn = document.getElementById('mailBtn');
+    if (mailBtn) {
+      const subject = 'Заказ книги «Подарок Тартини»';
+      const body = 'Здравствуйте, Наталья!\n\nХочу приобрести роман «Подарок Тартини» в PDF.\n\nМеня зовут: \nМой контакт для ответа: ';
+      mailBtn.href = 'mailto:natalymadam@yandex.ru?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    }
+
+    /* ── Форма заказа → mailto ── */
+    const form = document.getElementById('orderForm');
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const data = new FormData(form);
+        const name = (data.get('name') || '').toString().trim();
+        const contact = (data.get('contact') || '').toString().trim();
+        const message = (data.get('message') || '').toString().trim();
+        const consent = data.get('consent') ? 'да' : 'нет';
+
+        const subject = 'Заказ книги «Подарок Тартини»';
+        const body =
+          'Здравствуйте, Наталья!\n\n' +
+          'Меня зовут ' + name + '.\n' +
+          'Контакт для ответа: ' + contact + '\n\n' +
+          message + '\n\n' +
+          'Согласие на обработку ПДн: ' + consent + '\n\n' +
+          '— письмо отправлено с сайта nataly-madam.ru';
+
+        window.location.href =
+          'mailto:natalymadam@yandex.ru' +
+          '?subject=' + encodeURIComponent(subject) +
+          '&body=' + encodeURIComponent(body);
+      });
+    }
+
+    /* ── Анимация появления каскада ── */
+    (function() {
+      var hero = document.getElementById('vb-ptb-hero');
+      if (!hero) return;
+      var cascadeImages = hero.querySelectorAll('.vb-ptb-cascade__img');
+      var frames = hero.querySelectorAll('.vb-ptb-cascade__frame');
+      function animateCascade() {
+        cascadeImages.forEach(function(img, i) {
+          var baseTransform = img.style.transform || getComputedStyle(img).transform;
+          img.style.opacity = '0';
+          img.style.transform = baseTransform + ' translateY(30px)';
+          setTimeout(function() {
+            img.style.transition = 'opacity 0.8s ease, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1)';
+            img.style.opacity = '1';
+            img.style.transform = baseTransform;
+          }, 200 + i * 180);
+        });
+        frames.forEach(function(frame, i) {
+          frame.style.opacity = '0';
+          setTimeout(function() {
+            frame.style.transition = 'opacity 1s ease';
+            frame.style.opacity = '1';
+          }, 400 + i * 200);
+        });
+      }
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function(entries) {
+          entries.forEach(function(entry) {
+            if (entry.isIntersecting) { animateCascade(); observer.disconnect(); }
+          });
+        }, { threshold: 0.2 });
+        observer.observe(hero);
+      } else { animateCascade(); }
+    })();
+  </script>
+</body>
+</html>
